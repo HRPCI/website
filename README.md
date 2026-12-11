@@ -12,6 +12,7 @@ Modern, static website for **Human Rights Protection Council, India (HRPCI)**. P
 ├── honorary-doctorate.html
 ├── verify.html
 ├── members.html
+├── odisha-team.html
 ├── nomination.html
 ├── thank-you.html
 ├── contact.html
@@ -25,11 +26,13 @@ Modern, static website for **Human Rights Protection Council, India (HRPCI)**. P
     ├── slide1.jpg  ... slide4.jpg      (homepage hero slideshow — add your own)
     ├── event1.jpg  ... event6.jpg      (event gallery — add your own)
     └── awardee1.png ... awardee8.png   (awardee photo strip — add your own)
+└── images/members
+    └── member1.jpg ... member10.jpg   (members photo — add your own)
 ```
 
 ## Add your images
 
-Drop your photos into `images/` using the exact filenames above (jpg for slides/events, png for awardees). The homepage will pick them up automatically — no code changes needed. Recommended sizes:
+Drop your photos into `images/` using the exact filenames above (jpg for slides/events/members, png for awardees/logo). The homepage will pick them up automatically — no code changes needed. Recommended sizes:
 - Slides: 1920×1080 (landscape)
 - Event gallery: 800×600 (landscape, will be cropped to 4:3)
 - Awardee photos: 300×300 (square, will be cropped to a circle)
